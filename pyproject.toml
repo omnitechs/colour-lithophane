@@ -1,6 +1,6 @@
 [project]
 name = "color-bauble"
-version = "0.1.0"
+version = "0.1.1"
 description = "Full-color backlit spherical Christmas ornament generator for Bambu Lab P1S CMYW lithophanes."
 requires-python = ">=3.11"
 dependencies = [

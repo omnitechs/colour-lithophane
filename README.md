@@ -4,6 +4,8 @@ Map a photo onto a four-colour spherical lithophane and export aligned 3MF parts
 
 ![Model preview: CYAN / MESH, MAGENTA / MESH, WHITE / MESH](preview.png)
 
+Use [version 0.1.1 or later](https://github.com/omnitechs/colour-lithophane/releases/latest) for updated dependencies.
+
 ## First export
 
 Use Python 3.12 in a fresh virtual environment. The built-in colour wheel lets you test without uploading a photo.
